@@ -14,6 +14,38 @@ An uncensored (relaxed-moderation) Seedance 2.5 API wrapper. The most comprehens
 
 > ⚠️ **Content policy notice**: "Spicy" means reduced automated content-safety filtering, not an anything-goes endpoint. Generated content still must comply with MuAPI's and the underlying provider's terms of service and applicable law. Do not use this API to generate content involving minors, non-consensual imagery, or other prohibited material.
 
+<!-- seedance-2.6-section -->
+## 🎬 Seedance 2.6 API
+
+Seedance 2.6 Spicy (relaxed moderation) is live on [MuAPI](https://muapi.ai/seedance-2.6-spicy) as the `seedance-2.6-spicy-*` endpoints. The standard Seedance 2.6 API is at [muapi.ai/seedance-2.6](https://muapi.ai/seedance-2.6).
+
+Base URL `https://api.muapi.ai/api/v1/<endpoint>`, auth header `x-api-key`, then poll `GET /predictions/{request_id}/result`.
+
+- **Spicy (relaxed moderation):** `seedance-2.6-spicy-{text-to-video,image-to-video,first-last-frame,reference-to-video,video-edit,video-extend}`
+- **Standard / international:** `seedance-2.6-{...}` and `seedance-2.6-intl-{...}` with the same six endpoint names
+
+```bash
+curl -X POST https://api.muapi.ai/api/v1/seedance-2.6-spicy-text-to-video \
+  -H "x-api-key: $MUAPI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"prompt": "A cinematic drone shot over a misty mountain lake at sunrise", "resolution": "1080p", "duration": 8}'
+
+# then poll
+curl https://api.muapi.ai/api/v1/predictions/<request_id>/result -H "x-api-key: $MUAPI_API_KEY"
+```
+
+Price per output second (Spicy, no discount; the 5% off applies to the standard and international routes only):
+
+| Resolution | Spicy price |
+|---|---|
+| 720p | $0.437 |
+| 1080p | $1.0925 |
+| 4K | $1.748 |
+
+Standard and Intl routes carry a standing 5% off: ~~$0.38~~ $0.361 (720p), ~~$0.95~~ $0.9025 (1080p), ~~$1.52~~ $1.444 (4K).
+
+Docs: [Seedance-2.6-Spicy-API](https://github.com/Anil-matcha/Seedance-2.6-Spicy-API) (Spicy) and [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API) (standard). Pages: [muapi.ai/seedance-2.6-spicy](https://muapi.ai/seedance-2.6-spicy) and [muapi.ai/seedance-2.6](https://muapi.ai/seedance-2.6).
+
 <!-- seedance-3-seo -->
 ## 🎬 Seedance 3.0 API & Seedance 3.0 Spicy
 
