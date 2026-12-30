@@ -63,6 +63,7 @@ Docs: [Seedance-2.6-Spicy-API](https://github.com/Anil-matcha/Seedance-2.6-Spicy
 
 ## Related Projects
 
+- [Seedance 2.5 Spicy API on Hugging Face](https://huggingface.co/Muapi/Seedance-2.5-Spicy-API)
 - [Spicy AI Video Generator API](https://github.com/Anil-matcha/Spicy-AI-Video-Generator-API) — compare spicy video endpoints across Seedance 2.5/2, Wan 3.0 and MiniMax H3 in one guide.
 - [Seedance-2-API](https://github.com/Anil-matcha/Seedance-2-API) — Python wrapper for the standard-moderation Seedance 2.0, 2.5, and 2 Mini API.
 - [Seedance-2-Spicy-API](https://github.com/Anil-matcha/Seedance-2-Spicy-API) — Python SDK and MCP server for the Seedance 2 Spicy tier.
